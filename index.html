@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Un bon cadeau pour Fanny</title>
+  <meta name="description" content="Un bon cadeau rien que pour toi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <main class="scene" id="scene">
+    <div class="card" id="card">
+
+      <!-- RECTO : l'enveloppe / la surprise -->
+      <section class="face front" id="front" aria-label="Recto du bon cadeau">
+        <div class="arch" aria-hidden="true">
+          <svg viewBox="0 0 200 240" preserveAspectRatio="none">
+            <path d="M18 240 V118 Q18 52 100 12 Q182 52 182 118 V240" />
+            <path d="M32 240 V122 Q32 64 100 30 Q168 64 168 122 V240" class="inner" />
+          </svg>
+        </div>
+
+        <p class="eyebrow">Joyeux anniversaire</p>
+        <h1 class="name">Fanny</h1>
+        <p class="teaser">Un dernier cadeau pour toi</p>
+
+        <button class="btn" id="open" type="button">Ouvrir mon cadeau <span aria-hidden="true">✦</span></button>
+      </section>
+
+      <!-- VERSO : le bon cadeau -->
+      <section class="face back" id="back" aria-label="Bon cadeau" aria-hidden="true">
+        <p class="label">Bon cadeau</p>
+        <p class="valid-for">valable pour un exemplaire de</p>
+        <h2 class="title">Habibi</h2>
+        <p class="author">le roman graphique de Craig Thompson</p>
+
+        <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+        <dl class="details">
+          <div class="row">
+            <dt>À retirer chez</dt>
+            <dd>
+              <strong>Librairie Filigranes</strong><br>
+              Avenue des Arts 39–40<br>
+              1040 Bruxelles
+            </dd>
+          </div>
+          <div class="row">
+            <dt>From</dt>
+            <dd>Guillaume</dd>
+          </div>
+        </dl>
+
+        <p class="note">Ou autre exemple de roman graphique si ce dernier n'est pas à ton goût.</p>
+
+        <div class="stub">
+          <span class="code">N° HB-2026-0001</span>
+        </div>
+
+        <div class="actions">
+          <a class="link" href="https://www.google.com/maps/search/?api=1&query=Filigranes+Avenue+des+Arts+39+1040+Bruxelles" target="_blank" rel="noopener">Voir sur la carte ↗</a>
+          <button class="link" id="close" type="button">↺ Retourner la carte</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
